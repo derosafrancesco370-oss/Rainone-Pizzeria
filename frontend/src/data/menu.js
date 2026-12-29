@@ -5,7 +5,6 @@ export const MENU = [
     label: "Pizze",
     kicker: "Gourmet · Contemporanee · Tradizione",
     items: [
-      { name: "PIZZA PIÙ GUSTI", desc: "" },
       { name: "MARGHERITA", desc: "Basilico, Mozzarella, Olio evo, Pomodoro", price: "5,00" },
       { name: "BASE ROSSA", desc: "", price: "4,00" },
       { name: "Bianca cotto e mais", desc: "Mais, Mozzarella, Prosciutto cotto", price: "6,50" },
@@ -59,7 +58,6 @@ export const MENU = [
     items: [
       { name: "Panuozzo PORCHETTA", desc: "Patate lesse, Porchetta di Ariccia IGP, Provola affumicata", price: "10,00" },
       { name: "Panuozzo primavera", desc: "Mozzarella, Parmigiano Reggiano, Prosciutto crudo di Parma, Rucola", price: "10,00" },
-      { name: "PANUOZZO PIÙ GUSTI", desc: "", price: "10,00" },
     ],
   },
   {

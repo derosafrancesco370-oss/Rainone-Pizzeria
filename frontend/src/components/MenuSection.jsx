@@ -125,11 +125,9 @@ export const MenuSection = () => {
                     <span className="font-label text-[9px] uppercase tracking-[0.2em] text-white/30">
                       Rainone
                     </span>
-                    {item.price ? (
-                      <span className="font-serif-display text-2xl text-[#d6dbe1]">
-                        € {item.price}
-                      </span>
-                    ) : null}
+                    <span className="font-serif-display text-2xl text-[#d6dbe1]">
+                      € {item.price}
+                    </span>
                   </div>
                 </article>
               ))}
